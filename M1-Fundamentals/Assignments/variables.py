@@ -55,4 +55,3 @@ else:
 
     #Valid variable names: employee_name, employee2, total_salary
     #Invalid variable names: 1employee, employee-name, class
-    
