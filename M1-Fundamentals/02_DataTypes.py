@@ -26,6 +26,8 @@ employee_city=None
 print("None Data Type:", employee_city)
 print("Class:", type(employee_city))
 
+
+
 #6. Tuple Data Type --> Ordered collection of elements
 employee_details=("Akshay",101,10000.50,True,"Akshay")
 print("Tuple Data Type:", employee_details)
@@ -50,3 +52,11 @@ employee_dict={
     }
 print("Dictionary Data Type:", employee_dict)
 print("Class:", type(employee_dict))
+
+customer_middle_name = None
+
+if customer_middle_name is None:
+    print("Middle name is NULL")
+else:
+    print("Middle name is available")
+
