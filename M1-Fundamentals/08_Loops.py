@@ -6,7 +6,7 @@
 # and execute a block of code for each item in the sequence.
 #2. while loop --> The while loop is used to execute a block of code repeatedly as long as a specified condition is true.
 
-#5. Difference between for and while loops
+# Difference between for and while loops
 #   For loop	                                While loop
 #   Used to iterate over sequences	                Used while a condition is True
 #   Common when iteration count is known	        Common when iteration count is condition-dependent
