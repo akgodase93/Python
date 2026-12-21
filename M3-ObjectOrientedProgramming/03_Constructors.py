@@ -25,3 +25,8 @@ dept=input("Enter the department: ")
 
 emp=Employee(name,id,dept)
 emp.display_details();
+
+
+
+
+    
